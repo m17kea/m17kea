@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Michael Armitage's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 12482, Total PRs: 3815, Total Issues: 3669, Contributed to (last year): 52</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 12519, Total PRs: 3832, Total Issues: 3669, Contributed to (last year): 52</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 102.82308161382244;
+        stroke-dashoffset: 102.82289621702162;
       }
     }
   
