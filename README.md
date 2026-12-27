@@ -6,6 +6,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2400&pause=700&color=2E7D32&center=true&vCenter=true&width=900&lines=Orchestrating+agents+over+hand-coding+everything;Agentic+AI+for+real+operational+work;Reliability+over+heroics;Cost-aware+cloud+engineering" alt="Typing SVG" />
 </p>
 
+## Find my work
+- [armitage.cloud](https://armitage.cloud/) — my personal website and projects.
+- [Writing](https://blog.armitage.cloud/) — notes on AI and engineering.
+- [Codex Micro](https://micro.armitage.cloud/) — my physical AI controller project.
+
 ## What I care about
 - Building agentic systems that execute real work, not demos.
 - Orchestrating specialized agents instead of manually writing every implementation detail.
