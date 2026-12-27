@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="900" height="196" role="img" aria-labelledby="title">
+<title id="title">Armitage Lab — controller study</title>
+<defs>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#8fb2c6" opacity=".32"/></pattern>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#d6e7ed"/><stop offset="1" stop-color="#80a2bc"/></linearGradient>
+ <g id="key"><rect width="49" height="49" rx="10" fill="#091524"/><rect y="-7" width="49" height="48" rx="10" fill="#30475e" stroke="#56738b"/></g>
+</defs>
+<rect width="900" height="196" rx="17" fill="#0c1b2b"/>
+<rect width="900" height="196" rx="17" fill="url(#dots)"/>
+<path d="M43 134V60L78 101 113 60V134M78 101L50 134M61 121H112" stroke="#62ead2" stroke-width="9" stroke-linejoin="round" fill="none"/>
+<text x="148" y="119" font-family="Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-2" fill="#f1f8ff">Armitage Lab</text>
+<g transform="translate(716 94) scale(.92) rotate(-12) skewX(12) scale(1 .8)">
+ <rect x="-144" y="-59" width="288" height="156" rx="32" fill="#415e79" stroke="#89a7bb"/>
+ <rect x="-144" y="-79" width="288" height="156" rx="32" fill="url(#metal)" stroke="#ecfaff" stroke-width="2"/>
+ <rect x="-122" y="-58" width="147" height="30" rx="9" fill="#112233"/>
+ <path d="M-108 -43h22m7 0h45" stroke="#64ead3" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="80" cy="-17" r="46" fill="#0a1929"/>
+ <circle cx="80" cy="-31" r="44" fill="#28415a" stroke="#13293c" stroke-width="6"/>
+ <circle cx="80" cy="-31" r="37" fill="none" stroke="#577187" stroke-width="2"/>
+ <path d="M80 -69v17" stroke="#62ead2" stroke-width="5"/>
+ <use href="#key" x="-121" y="7"/><use href="#key" x="-61" y="7"/><use href="#key" x="-1" y="7"/>
+ <path d="M-90 14l-10 10 10 10m48 -20 10 10 -10 10" fill="none" stroke="#fff" stroke-width="4"/>
+ <rect x="15" y="16" width="17" height="17" rx="3" fill="#ff9870"/>
+</g></svg>

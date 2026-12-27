@@ -1,44 +1,26 @@
-<h1 align="center">Michael Armitage</h1>
-<p align="center">
-  <strong>Agentic AI operator</strong> orchestrating autonomous systems, reliable automation, and practical cloud tooling.
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2400&pause=700&color=2E7D32&center=true&vCenter=true&width=900&lines=Orchestrating+agents+over+hand-coding+everything;Agentic+AI+for+real+operational+work;Reliability+over+heroics;Cost-aware+cloud+engineering" alt="Typing SVG" />
-</p>
+[![Armitage Lab — illustrated controller with a rotary dial and three keys](./profile/lab.svg)](https://armitage.cloud/)
 
-## Find my work
-- [armitage.cloud](https://armitage.cloud/) — my personal website and projects.
-- [Writing](https://blog.armitage.cloud/) — notes on AI and engineering.
-- [Codex Micro](https://micro.armitage.cloud/) — my physical AI controller project.
+# Michael Armitage
 
-## What I care about
-- Building agentic systems that execute real work, not demos.
-- Orchestrating specialized agents instead of manually writing every implementation detail.
-- Making cloud decisions with both reliability and cost in mind.
+I build AI systems and cloud tools. Lately I’ve been thinking about how to stop an agent. Sometimes that means asking permission before saving a file. Sometimes I want a button I can press.
 
-## Current focus
-- Multi-agent orchestration patterns, guardrails, and evaluation.
-- AI-assisted operational workflows for engineering and platform teams.
-- AWS cost optimization workflows and follow-through actions.
-- CI/CD stability and eliminating flaky feedback loops.
-- Safe Kubernetes operations with strong environment guardrails.
+[Armitage Lab](https://armitage.cloud/) · [Writing](https://blog.armitage.cloud/) · [Interactive tutorials](https://armitage.cloud/learn/)
 
-## Toolbox
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+## On my workbench
 
-## GitHub at a glance
-![GitHub stats](./profile/stats.svg)
-![Top languages](./profile/top-langs.svg)
-![GitHub streak](https://streak-stats.demolab.com?user=m17kea&theme=dark&hide_border=true)
+- **[Codex Micro](https://micro.armitage.cloud/)** — I’m designing a one-handed controller for Codex. [Try the virtual prototype](https://armitage.cloud/apps/micro/) before I build the first physical one.
+- **[MA Lightbox](https://armitage.cloud/projects/ma-lightbox/)** — My initials share a diagonal. See how I split the sign into four printable parts and offset the seams to keep the light even.
 
----
-<p>
-  If you're building with agentic AI, platform engineering, or cloud operations, let's connect and build something useful.
-</p>
+## Try it yourself
+
+[Give an AI agent a job with limits](https://armitage.cloud/learn/ai/agents/) and see where it should stop. Or [build a call bell in Home Assistant](https://armitage.cloud/home-assistant/first-automation/) with two virtual switches and follow the automation trace.
+
+## Public contributions
+
+<!-- activity -->
+**114** distinct commits · **25** merged pull requests · **35** issues opened
+
+*GitHub public search · 27 Dec 2026 UTC · One count per authored commit SHA on indexed default branches.*
+<!-- /activity -->
+
+I wrote a [Python client for the Eufy RoboVac](https://github.com/m17kea/eufy-robovac-client/commit/6cf388374ef319281a588f5d09b864cec1088786) and documented [installation in Home Assistant](https://github.com/m17kea/ha-eufy-robovac/commit/b81f15002ec8b177210190ef7db080e65941a232). I’ve also fixed [C# commands in the AWS CDK workshop](https://github.com/aws-samples/aws-cdk-intro-workshop/pull/205) and [a Linux configuration example in ASP.NET Core docs](https://github.com/dotnet/AspNetCore.Docs/pull/12924).
