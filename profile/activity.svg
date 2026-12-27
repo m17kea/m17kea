@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img">
+<title>75 distinct commits, 25 merged pull requests, 35 issues opened</title>
+<style>
+.bg{fill:#f7f7f5}.bar{fill:#e1e2df}.blue{fill:#075fce}text{fill:#171719;font-family:Arial,sans-serif}
+@media(prefers-color-scheme:dark){.bg{fill:#0b1016}.bar{fill:#36414b}.blue{fill:#87e6ff}text{fill:#f2f6fa}}
+</style>
+<rect width="900" height="220" class="bg"/>
+<g transform="translate(27 0)">
+<text y="100" font-size="94" letter-spacing="-5" font-weight="bold">75</text>
+<text y="149" font-size="32" letter-spacing="-1">Commits</text>
+<rect y="177" width="246" height="13" class="bar"/>
+<rect y="177" width="246.00" height="13" fill="#ff591e"/>
+</g>
+<g transform="translate(327 0)">
+<text y="100" font-size="94" letter-spacing="-5" font-weight="bold">25</text>
+<text y="149" font-size="32" letter-spacing="-1">Merged PRs</text>
+<rect y="177" width="246" height="13" class="bar"/>
+<rect y="177" width="82.00" height="13" class="blue"/>
+</g>
+<g transform="translate(627 0)">
+<text y="100" font-size="94" letter-spacing="-5" font-weight="bold">35</text>
+<text y="149" font-size="32" letter-spacing="-1">Issues opened</text>
+<rect y="177" width="246" height="13" class="bar"/>
+<rect y="177" width="114.80" height="13" class="blue"/>
+</g>
+</svg>

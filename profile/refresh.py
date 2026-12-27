@@ -33,6 +33,32 @@ def commits():
     return len({r["sha"] for r in rows if (r["author"] or {}).get("login") == "m17kea"})
 
 
+def draw(count, merged, issues, date):
+    values = (count, merged, issues)
+    title = f"{count} distinct commits, {merged} merged pull requests, {issues} issues opened"
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img">
+<title>{title}</title>
+<style>
+.bg{{fill:#f7f7f5}}.bar{{fill:#e1e2df}}.blue{{fill:#075fce}}text{{fill:#171719;font-family:Arial,sans-serif}}
+@media(prefers-color-scheme:dark){{.bg{{fill:#0b1016}}.bar{{fill:#36414b}}.blue{{fill:#87e6ff}}text{{fill:#f2f6fa}}}}
+</style>
+<rect width="900" height="220" class="bg"/>
+"""
+    for i, (n, label) in enumerate(zip(values, ("Commits", "Merged PRs", "Issues opened"))):
+        x = 27 + i * 300
+        style = ('fill="#ff591e"', 'class="blue"', 'class="blue"')[i]
+        svg += f"""<g transform="translate({x} 0)">
+<text y="100" font-size="94" letter-spacing="-5" font-weight="bold">{n}</text>
+<text y="149" font-size="32" letter-spacing="-1">{label}</text>
+<rect y="177" width="246" height="13" class="bar"/>
+<rect y="177" width="{246 * n / max(values):.2f}" height="13" {style}/>
+</g>
+"""
+    block = (f"![{title}](./profile/activity.svg)\n\n"
+             f"*GitHub public search · {date} UTC · One count per authored commit SHA on indexed default branches.*")
+    return svg + "</svg>\n", block
+
+
 def refresh():
     count = commits()
     merged = search("issues", "is:public+is:pr+is:merged")["total_count"]
@@ -40,8 +66,7 @@ def refresh():
     if min(count, merged, issues) <= 0:
         raise ValueError("Unexpected empty result")
     date = datetime.now(timezone.utc).strftime("%d %b %Y")
-    block = (f"**{count}** distinct commits · **{merged}** merged pull requests · **{issues}** issues opened\n\n"
-             f"*GitHub public search · {date} UTC · One count per authored commit SHA on indexed default branches.*")
+    svg, block = draw(count, merged, issues, date)
     readme = Path(__file__).resolve().parents[1] / "README.md"
     updated, n = re.subn(r"<!-- activity -->.*?<!-- /activity -->",
                          f"<!-- activity -->\n{block}\n<!-- /activity -->",
@@ -49,6 +74,7 @@ def refresh():
     if n != 1:
         raise ValueError("Expected one activity block")
     print(block)
+    Path(__file__).with_name("activity.svg").write_text(svg)
     readme.write_text(updated)
 
 
